@@ -1,0 +1,51 @@
+/* Simple styling for Pong game */
+:root{
+  --bg:#0b1220;
+  --panel:#0f1724;
+  --accent:#0ef;
+  --muted:#9aa4b2;
+  --white:#e6eef6;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;font-family:Inter,Roboto,Arial,sans-serif}
+
+html,body{
+  height:100%;
+  background:linear-gradient(180deg,#08101a 0%, #041018 100%);
+  color:var(--white);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+#container{
+  width:860px;
+  max-width:95%;
+  text-align:center;
+  padding:18px;
+  border-radius:10px;
+  background:rgba(255,255,255,0.02);
+  box-shadow:0 6px 30px rgba(2,6,23,0.6);
+}
+
+h1{font-weight:600;margin-bottom:8px}
+
+#scoreboard{
+  font-size:28px;
+  letter-spacing:4px;
+  margin-bottom:10px;
+  color:var(--accent);
+}
+
+canvas{
+  display:block;
+  margin:0 auto;
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);
+  border:2px solid rgba(255,255,255,0.06);
+  border-radius:6px;
+  cursor:crosshair;
+  outline:none;
+}
+
+#controls{font-size:13px;color:var(--muted);margin-top:8px}
+#message{font-size:14px;color:var(--muted);margin-top:6px}
